@@ -1,0 +1,61 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep",
+      "Agent",
+      "NotebookEdit",
+      "WebSearch",
+      "WebFetch",
+      "Skill(keybindings-help)",
+      "Bash(git *)",
+      "Bash(cd *)",
+      "Bash(ls *)",
+      "Bash(cat *)",
+      "Bash(head *)",
+      "Bash(tail *)",
+      "Bash(python *)",
+      "Bash(python3 *)",
+      "Bash(pip *)",
+      "Bash(uv *)",
+      "Bash(mkdir *)",
+      "Bash(cp *)",
+      "Bash(mv *)",
+      "Bash(wc *)",
+      "Bash(find *)",
+      "Bash(grep *)",
+      "Bash(rg *)",
+      "Bash(which *)",
+      "Bash(echo *)",
+      "Bash(source *)",
+      "Bash(conda *)",
+      "Bash(nvidia-smi*)",
+      "Bash(du *)",
+      "Bash(df *)",
+      "Bash(ss *)",
+      "Bash(curl *)",
+      "Bash(xargs *)",
+      "Bash(env *)",
+      "Bash(bash *)",
+      "Bash(date *)"
+    ],
+    "defaultMode": "acceptEdits"
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "~/.claude/statusline-command.sh"
+  },
+  "enabledPlugins": {
+    "code-simplifier@claude-plugins-official": true,
+    "claude-md-management@claude-plugins-official": true,
+    "pyright-lsp@claude-plugins-official": true,
+    "skill-creator@claude-plugins-official": true,
+    "ralph-loop@claude-plugins-official": false,
+    "superpowers@claude-plugins-official": false
+  },
+  "syntaxHighlightingDisabled": false,
+  "skipDangerousModePermissionPrompt": true
+}
